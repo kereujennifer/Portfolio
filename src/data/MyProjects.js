@@ -2,26 +2,46 @@
 export const myProjects = [
   {
     id: 1,
-    title: "Makazi",
-    subtitle: "Property Management System",
+    title: "Enterprise Resource Management API",
+    subtitle: "Multi-tenant Backend Application",
+    status: "Planned",
     description:
-      "Designed and developed a property management system that enables landlords and property agents to list and manage properties, while allowing prospective tenants to discover available homes and track property-related payments.",
-    technologies: ["React", "ASP.NET Core", "MSSQL"],
+      "A backend-focused application designed to manage organizational operations through a secure REST API. The system will demonstrate multi-tenant architecture, authentication, role-based authorization, database management and structured API development.",
+    technologies: [
+      "C#",
+      "ASP.NET Core Web API",
+      "Entity Framework Core",
+      "SQL Server",
+    ],
+    features: [
+      "JWT Authentication and Authorization",
+      "Multi-tenant data isolation",
+      "Role-based access control",
+      "Filtering, searching and pagination",
+      "Validation and exception handling",
+      "Unit and integration testing",
+    ],
   },
   {
     id: 2,
-    title: "MediCore",
-    subtitle: "Hospital Management System",
+    title: "Background Job Processing System",
+    subtitle: "Asynchronous Processing",
+    status: "Planned",
     description:
-      "My first major project, initially developed using ASP.NET MVC and later revamped as technology evolved. I modernized the architecture by replacing the MVC-based implementation with an ASP.NET Core Web API backend and a React frontend.",
-    technologies: ["React", "ASP.NET Core", "MSSQL"],
-  },
-  {
-    id: 3,
-    title: "RideSafe",
-    subtitle: "Car Rental Management System",
-    description:
-      "Designed and developed a car rental management platform connecting vehicle owners with prospective renters. The platform provides a structured way to list vehicles and manage rental information, helping reduce exposure to fraudulent rental arrangements.",
-    technologies: ["React", "ASP.NET Core", "PostgreSQL"],
+      "A backend system for scheduling and processing long-running tasks outside the main application request cycle. It will demonstrate background job execution, failure handling, automatic retries and job monitoring.",
+    technologies: [
+      "C#",
+      "ASP.NET Core",
+      "Hangfire",
+      "SQL Server",
+    ],
+    features: [
+      "Background job scheduling",
+      "Recurring and delayed jobs",
+      "Retry and failure handling",
+      "Job execution tracking",
+      "Logging and monitoring",
+      "Job history management",
+    ],
   },
 ];
